@@ -1,12 +1,61 @@
-# React + Vite
+# Image Captioning Model with Observer Personas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a modern web application for image captioning using advanced vision-language models (BLIP/BLIP2) and persona-based style transfer (GPT-2). Users can upload images, select a model, and choose an observer persona (historian, philosopher, poet, baby, teacher, woman, man, general) to generate contextually relevant captions.
 
-Currently, two official plugins are available:
+## Features
+- Upload images and generate captions using BLIP or BLIP2
+- Select observer personas for stylized captions (historian, philosopher, poet, etc.)
+- Persona-based style transfer using GPT-2
+- Elegant, modern React frontend
+- Flask backend with HuggingFace transformers
+- Easy to extend with your own models or prompts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
+- Python 3.8+
+- Node.js & npm
+- Git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend Setup
+1. Install dependencies:
+   ```bash
+   pip install flask flask_cors transformers torch pillow
+   ```
+2. Run the backend:
+   ```bash
+   python backend/app.py
+   ```
+
+### Frontend Setup
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the frontend:
+   ```bash
+   npm run dev
+   ```
+
+### Usage
+- Open the frontend in your browser (usually http://localhost:5173)
+- Upload an image, select a model and observer persona
+- View the generated caption and stylized output
+
+## Project Structure
+- `backend/app.py`: Flask backend, BLIP/BLIP2, GPT-2, persona logic
+- `src/`: React frontend
+- `vite.config.js`: Proxy configuration
+- `test_images/`: Sample images for testing
+
+## Extending the Project
+- Add new observer personas by updating the prompts in `app.py`
+- Fine-tune or replace models for improved captioning or style transfer
+- Deploy backend and frontend for production use
+
+## License
+This project is for educational and research purposes.
+
+---
+
+Created by Kartikey Malkani
